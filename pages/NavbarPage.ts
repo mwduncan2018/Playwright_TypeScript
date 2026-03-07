@@ -6,7 +6,7 @@ export class NavbarPage extends BasePage {
     private readonly CONTACT_LINK = "[data-cy='ContactNav']";
 
     async goToHome() {
-        await this.page.goto('http://localhost:3000');
+        await this.page.goto('/');
     }
 
     async goToProductList() {
